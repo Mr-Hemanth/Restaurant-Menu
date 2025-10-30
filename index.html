@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu Webapp</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #0F172A, #0F766E);
+            color: #F8FAFC;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        
+        .container {
+            max-width: 800px;
+            padding: 2rem;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #FF6B35;
+        }
+        
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+        
+        .links {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        a {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: #FF6B35;
+            color: white;
+            text-decoration: none;
+            border-radius: 0.5rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        a:hover {
+            background: #E55320;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+        }
+        
+        .tech-stack {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .tech-stack h2 {
+            color: #FDE68A;
+            margin-top: 0;
+        }
+        
+        .tech-stack ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+        
+        .tech-stack li {
+            background: rgba(15, 118, 110, 0.5);
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+        }
+        
+        footer {
+            margin-top: 2rem;
+            color: #94A3B8;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Restaurant Menu Webapp</h1>
+        <p>A modern MERN stack application for restaurant menu management with QR code access, supporting both dine-in and takeaway experiences.</p>
+        
+        <div class="tech-stack">
+            <h2>Tech Stack</h2>
+            <ul>
+                <li>MongoDB</li>
+                <li>Express.js</li>
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Tailwind CSS</li>
+                <li>Framer Motion</li>
+            </ul>
+        </div>
+        
+        <div class="links">
+            <a href="client/build/index.html">View Frontend</a>
+            <a href="server/server.js">View Backend</a>
+            <a href="README.md">View Documentation</a>
+        </div>
+        
+        <footer>
+            <p>Restaurant Menu Webapp &copy; 2025</p>
+        </footer>
+    </div>
+</body>
+</html>
